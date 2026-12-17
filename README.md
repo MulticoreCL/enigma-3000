@@ -83,6 +83,8 @@ Pasos:
 
 Estado actual: desplegado como Blueprint en Render (servicio `enigma-3000`, runtime Node, región `oregon`) desde el repo [`MulticoreCL/enigma-3000`](https://github.com/MulticoreCL/enigma-3000), con URL pública <https://enigma-3000.onrender.com> y health check en <https://enigma-3000.onrender.com/healthz>.
 
+> Nota: el Blueprint se creó usando la URL pública del repo, así que Render no tiene instalada la GitHub App en la cuenta. Los cambios nuevos en `public/` se publican con **Manual Deploy** desde el panel de Render; si quieres auto-deploy en cada push, instala la GitHub App de Render con acceso solo a `enigma-3000` y vuelve a vincular el servicio.
+
 ## Estructura
 
 ```
