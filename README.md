@@ -4,6 +4,8 @@
 
 **Enigma 3000** es un decodificador humorístico del sofá: le cuentas qué te dijeron *exactamente*, cómo lo dijeron y qué hacían mientras tanto, y la app te devuelve un diagnóstico 100 % hipotético con nivel de literalidad, traducción probable del subtexto, fiscal vs. abogado defensor, simulador de respuestas y una ruleta de gestos de paz.
 
+🚀 **Demo en vivo:** <https://enigma-3000.onrender.com> · (plan gratuito de Render: la primera visita tras un rato inactivo puede tardar unos segundos en despertar).
+
 > [!IMPORTANT]
 > **Es humor, no lectura de mentes.** Ninguna mujer es un monolito y ninguna frase resume a nadie. Los porcentajes son inventados, no hay ciencia aquí y la app no sustituye una conversación honesta. Si el tema es serio, hablen en serio (y si hace falta, busquen ayuda profesional). La app también incluye chistes sobre el fiscal y el defensor *internos* de quien la usa: el despiste suele ser de quien escucha.
 
@@ -78,6 +80,8 @@ Pasos:
 2. En Render: **New → Blueprint** y elige el repo (o crea un **Web Service** manual con los mismos valores).
 3. Render detecta `render.yaml` y despliega. La URL pública queda lista cuando `/healthz` responde `ok`.
 4. En el plan gratuito el servicio se duerme tras un rato sin visitas; la primera visita puede tardar unos segundos en despertar.
+
+Estado actual: desplegado como Blueprint en Render (servicio `enigma-3000`, runtime Node, región `oregon`) desde el repo [`MulticoreCL/enigma-3000`](https://github.com/MulticoreCL/enigma-3000), con URL pública <https://enigma-3000.onrender.com> y health check en <https://enigma-3000.onrender.com/healthz>.
 
 ## Estructura
 
