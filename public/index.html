@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Enigma 3000 · El decodificador del sofá</title>
+    <meta
+      name="description"
+      content="Enigma 3000 decodifica con humor lo que dijo, el tono y las micro-señales. Cuestionario dinámico, alertas de frases trampa, fiscal vs. defensor y ruleta de gestos de paz."
+    />
+    <meta name="theme-color" content="#fff6e7" />
+    <meta property="og:title" content="Enigma 3000 · El decodificador del sofá" />
+    <meta
+      property="og:description"
+      content="La mente de una mujer es el enigma más grande del universo; te ayudamos a intentar comprenderla (con humor y cero lectura de mentes)."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link
+      rel="preload"
+      href="/fonts/fraunces-latin-full-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/space-grotesk-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <!-- Sprite de iconos -->
+    <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M4 12h15M13 6l6 6-6 6" />
+      </symbol>
+      <symbol id="i-refresh" viewBox="0 0 24 24">
+        <path d="M20 11a8 8 0 1 0-2.3 6.1" />
+        <path d="M20 4v7h-7" />
+      </symbol>
+      <symbol id="i-bookmark" viewBox="0 0 24 24">
+        <path d="M6 4.5h12v16l-6-3.7-6 3.7z" />
+      </symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24">
+        <rect x="8" y="8" width="11" height="12" rx="2" />
+        <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h2" />
+      </symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24">
+        <path d="M4 7h16M9 7V4.5h6V7M7 7l1 13h8l1-13M10 11v5M14 11v5" />
+      </symbol>
+      <symbol id="i-play" viewBox="0 0 24 24">
+        <path d="M8 5.5v13l11-6.5z" />
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="M4.5 12.5l5 5 10-11" />
+      </symbol>
+      <symbol id="i-x" viewBox="0 0 24 24">
+        <path d="M6 6l12 12M18 6L6 18" />
+      </symbol>
+      <symbol id="i-back" viewBox="0 0 24 24">
+        <path d="M20 12H5M11 6l-6 6 6 6" />
+      </symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24">
+        <path d="M12 2.5l2.1 6.6 6.9 2.4-6.9 2.4L12 20.5l-2.1-6.6L3 11.5l6.9-2.4z" />
+      </symbol>
+    </svg>
+
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <button class="brand" id="brand-home" type="button" aria-label="Enigma 3000, ir al inicio">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" role="presentation">
+              <circle cx="20" cy="20" r="19" fill="#17213a" />
+              <path d="M6.5 20c3.5-6.2 8.2-9.3 13.5-9.3S30 13.8 33.5 20c-3.5 6.2-8.2 9.3-13.5 9.3S10 26.2 6.5 20Z" fill="#fff6e7" />
+              <circle cx="20" cy="20" r="5.4" fill="#ff5a3c" />
+              <circle cx="21.8" cy="18.2" r="1.6" fill="#17213a" />
+            </svg>
+          </span>
+          <span class="brand__name">Enigma <span class="brand__num">3000</span></span>
+        </button>
+
+        <nav class="main-nav" aria-label="Navegación principal">
+          <button class="nav-link" data-nav="home" type="button">Inicio</button>
+          <button class="nav-link" data-nav="quiz" type="button">Decodificador</button>
+          <button class="nav-link" data-nav="history" type="button">
+            Mis despistes <span class="nav-count" id="nav-count" aria-hidden="true">0</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido" tabindex="-1">
+      <!-- ============================== INICIO ============================== -->
+      <section id="view-home" class="view" aria-labelledby="hero-title">
+        <div class="hero">
+          <div class="hero__grid-bg" aria-hidden="true"></div>
+          <div class="container hero-grid">
+            <div class="hero-copy">
+              <p class="eyebrow">
+                <span class="eyebrow__dot" aria-hidden="true"></span>
+                Centro de decodificación afectiva
+                <span class="eyebrow__sep" aria-hidden="true">/</span>
+                Edición sofá
+              </p>
+              <h1 class="hero-title" id="hero-title" tabindex="-1">
+                La mente de una mujer es el enigma más grande del universo, te ayudamos a intentar comprenderla.
+              </h1>
+              <div class="slogan-bar">
+                <span class="slogan-counter mono" id="slogan-counter">Lema 01 / 07</span>
+                <button class="slogan-next" id="slogan-next" type="button">
+                  <svg class="icon" aria-hidden="true"><use href="#i-refresh" /></svg>
+                  Otro lema
+                </button>
+              </div>
+              <p class="hero-lead">
+                Escribe lo que dijo, afina el tono y las micro-señales, y deja que nuestro radar sentimental
+                —científico lo justo— te dé el parte meteorológico del sofá.
+              </p>
+              <div class="hero-actions">
+                <button class="btn btn--primary btn--lg" id="hero-cta" type="button">
+                  <span id="hero-cta-label">Abrir el decodificador</span>
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+                </button>
+                <a class="btn btn--ghost btn--lg" href="#como-funciona">Cotillear cómo funciona</a>
+              </div>
+              <ul class="hero-facts" aria-label="Ventajas">
+                <li><span aria-hidden="true">✦</span> 3 preguntas para empezar</li>
+                <li><span aria-hidden="true">✦</span> Sin registro</li>
+                <li><span aria-hidden="true">✦</span> Tus datos se quedan en tu navegador</li>
+              </ul>
+            </div>
+
+            <div class="hero-stage" aria-hidden="true">
+              <div class="radar-disc">
+                <span class="radar-ring radar-ring--1"></span>
+                <span class="radar-ring radar-ring--2"></span>
+                <span class="radar-ring radar-ring--3"></span>
+                <span class="radar-sweep"></span>
+                <span class="radar-blip radar-blip--1"></span>
+                <span class="radar-blip radar-blip--2"></span>
+                <span class="radar-blip radar-blip--3"></span>
+              </div>
+
+              <div class="sticker sticker--hypo">
+                <strong>100% hipotético</strong>
+                <span>0% científico</span>
+              </div>
+
+              <article class="case-card">
+                <div class="case-card__top">
+                  <span class="mono">Expediente del sofá</span>
+                  <span class="mono">Nº 0007</span>
+                </div>
+                <div class="hazard-stripe"></div>
+                <div class="case-card__body">
+                  <p class="case-label">Ella dijo:</p>
+                  <p class="case-quote">«No, tú haz lo que quieras.»</p>
+                  <div class="case-alert">
+                    <span class="case-alert__icon">🚨</span>
+                    <div>
+                      <strong>Zona minada detectada</strong>
+                      <span class="mono">Literalidad estimada: 3%</span>
+                    </div>
+                  </div>
+                  <div class="case-translation">
+                    <span class="case-label">Traducción probable:</span>
+                    <p>«Elige bien, porque estoy tomando nota mental de tu respuesta.»</p>
+                  </div>
+                  <div class="case-meter">
+                    <div class="case-meter__blocks">
+                      <span class="is-on"></span><span class="is-on"></span><span class="is-on"></span>
+                    </div>
+                    <div class="case-meter__text">
+                      <span class="mono">Nivel 3 · Modo CSI</span>
+                      <span class="mono">8/10</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <div class="weather-ticket">
+                <div class="weather-ticket__row">
+                  <span class="mono">Pronóstico</span>
+                  <span class="weather-ticket__icon">⛈️</span>
+                </div>
+                <strong>Nublado con probabilidad de tormenta</strong>
+                <span>+3 preguntas extra desbloqueadas</span>
+              </div>
+
+              <div class="round-sticker">TODO BIEN<span>™</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee__track">
+            <div class="marquee__group">
+              <span>Suspiro largo</span><i>✦</i>
+              <span>Risa seca</span><i>✦</i>
+              <span>«Todo bien»</span><i>✦</i>
+              <span>Silencio de 400 kg</span><i>✦</i>
+              <span>Mirada fija</span><i>✦</i>
+              <span>Platos lavados con furia</span><i>✦</i>
+              <span>Monosílabos + celular</span><i>✦</i>
+              <span>«Tú sabrás»</span><i>✦</i>
+            </div>
+            <div class="marquee__group">
+              <span>Suspiro largo</span><i>✦</i>
+              <span>Risa seca</span><i>✦</i>
+              <span>«Todo bien»</span><i>✦</i>
+              <span>Silencio de 400 kg</span><i>✦</i>
+              <span>Mirada fija</span><i>✦</i>
+              <span>Platos lavados con furia</span><i>✦</i>
+              <span>Monosílabos + celular</span><i>✦</i>
+              <span>«Tú sabrás»</span><i>✦</i>
+            </div>
+          </div>
+        </div>
+
+        <section class="how container" id="como-funciona" aria-labelledby="how-title">
+          <div class="section-intro">
+            <div>
+              <p class="eyebrow">Cómo funciona</p>
+              <h2 class="section-title" id="how-title">Tres preguntas.<br /><em>Cero bolas de cristal.</em></h2>
+            </div>
+            <p class="section-lead">
+              El cuestionario empieza corto y crece solo si la cosa se pone espesa. Tú sueltas las pistas; el
+              medidor decide si hace falta abrir la Sala de Reconstrucción de Hechos.
+            </p>
+          </div>
+
+          <div class="steps-grid">
+            <article class="step-card step-card--one">
+              <div class="step-card__top">
+                <span class="step-card__num mono">01</span>
+                <span class="step-card__icon" aria-hidden="true">🔍</span>
+              </div>
+              <h3>Escribe la frase</h3>
+              <p>Tal cual la dijo. El radar busca frases trampa, palabras clave y pistas de contexto.</p>
+              <div class="step-card__tag">Detector de frases trampa incluido</div>
+            </article>
+            <article class="step-card step-card--two">
+              <div class="step-card__top">
+                <span class="step-card__num mono">02</span>
+                <span class="step-card__icon" aria-hidden="true">🎚️</span>
+              </div>
+              <h3>Calibra el tono</h3>
+              <p>Suspiro, risa seca, platos lavados con furia… Cuanto más contexto, más crece el cuestionario.</p>
+              <div class="step-card__tag">Tono + micro-señales</div>
+            </article>
+            <article class="step-card step-card--three">
+              <div class="step-card__top">
+                <span class="step-card__num mono">03</span>
+                <span class="step-card__icon" aria-hidden="true">🔮</span>
+              </div>
+              <h3>Recibe el veredicto</h3>
+              <p>Literal vs. subtexto, fiscal vs. defensor, probador de frases y tu gesto de paz en la ruleta.</p>
+              <div class="step-card__tag">Porcentajes 100% inventados</div>
+            </article>
+          </div>
+        </section>
+
+        <section class="forecast-band" aria-labelledby="forecast-title">
+          <div class="container">
+            <div class="forecast-head">
+              <div>
+                <p class="eyebrow eyebrow--yellow">El cuestionario que crece</p>
+                <h2 class="section-title section-title--light" id="forecast-title">
+                  El medidor decide <em>cuánto cavar.</em>
+                </h2>
+              </div>
+              <p class="section-lead section-lead--light">
+                Empiezas con 3 preguntas. Si el nivel sube, se desbloquean preguntas extra o directamente el Modo
+                CSI. Nada de formularios interminables.
+              </p>
+            </div>
+
+            <div class="forecast-grid">
+              <article class="forecast-card forecast-card--1">
+                <div class="forecast-card__top">
+                  <span class="mono">Nivel 1 · 0–2 pts</span>
+                  <span class="forecast-card__icon" aria-hidden="true">🌤️</span>
+                </div>
+                <h3>Brisa ligera</h3>
+                <p>Malentendido tonto, despiste cotidiano. Resultado rápido y sin dramatizar.</p>
+                <div class="forecast-card__unlock">Resultado rápido</div>
+              </article>
+              <article class="forecast-card forecast-card--2">
+                <div class="forecast-card__top">
+                  <span class="mono">Nivel 2 · 3–5 pts</span>
+                  <span class="forecast-card__icon" aria-hidden="true">⛈️</span>
+                </div>
+                <h3>Nublado con probabilidad de tormenta</h3>
+                <p>Se olvidó una fecha, un plan o un comentario desafortunado. Toca investigar un poco más.</p>
+                <div class="forecast-card__unlock">+3 preguntas extra</div>
+              </article>
+              <article class="forecast-card forecast-card--3">
+                <div class="hazard-stripe hazard-stripe--thin"></div>
+                <div class="forecast-card__top">
+                  <span class="mono">Nivel 3 · 6–10 pts</span>
+                  <span class="forecast-card__icon" aria-hidden="true">🚨</span>
+                </div>
+                <h3>Alerta meteorológica · Modo CSI</h3>
+                <p>Respuestas cortas, el clásico «Tú sabrás» o algo de hace días que recién salió a la luz.</p>
+                <div class="forecast-card__unlock">Sala de Reconstrucción de Hechos</div>
+              </article>
+            </div>
+
+            <div class="forecast-cta">
+              <button class="btn btn--yellow btn--lg" id="forecast-cta" type="button">
+                <span id="forecast-cta-label">Empezar por la frase</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+              </button>
+              <p>Sin registro · Tus respuestas no se envían a ningún servidor</p>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- ============================== CUESTIONARIO ============================== -->
+      <section id="view-quiz" class="view view--quiz" hidden aria-labelledby="quiz-title">
+        <div class="container quiz-shell">
+          <div class="quiz-topline">
+            <button class="text-link" id="quiz-exit" type="button">
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-back" /></svg>
+              Salir al inicio
+            </button>
+            <span class="mono quiz-topline__tag">Decodificador · Enigma 3000</span>
+          </div>
+
+          <div class="quiz-layout">
+            <aside class="meter-panel" id="meter-panel" aria-label="Medidor de complejidad"></aside>
+            <div class="quiz-main">
+              <div class="progress-wrap">
+                <div class="progress-meta">
+                  <span class="mono" id="progress-label">Pregunta 1 de 3</span>
+                  <span class="mono progress-meta__hint" id="progress-hint">La frase</span>
+                </div>
+                <div
+                  class="progress-track"
+                  role="progressbar"
+                  aria-label="Progreso del cuestionario"
+                  aria-valuemin="1"
+                  aria-valuemax="3"
+                  aria-valuenow="1"
+                  id="progress-track"
+                >
+                  <div class="progress-fill" id="progress-fill"></div>
+                </div>
+              </div>
+              <h1 class="sr-only" id="quiz-title">Cuestionario del decodificador</h1>
+              <div id="quiz-card" class="question-card"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============================== RESULTADO ============================== -->
+      <section id="view-result" class="view view--result" hidden aria-labelledby="result-title">
+        <div id="result-root"></div>
+      </section>
+
+      <!-- ============================== HISTORIAL ============================== -->
+      <section id="view-history" class="view view--history" hidden aria-labelledby="history-title">
+        <div class="container history-shell" id="history-root"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="brand brand--footer">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" role="presentation">
+                <circle cx="20" cy="20" r="19" fill="#fff6e7" />
+                <path d="M6.5 20c3.5-6.2 8.2-9.3 13.5-9.3S30 13.8 33.5 20c-3.5 6.2-8.2 9.3-13.5 9.3S10 26.2 6.5 20Z" fill="#17213a" />
+                <circle cx="20" cy="20" r="5.4" fill="#ff5a3c" />
+                <circle cx="21.8" cy="18.2" r="1.6" fill="#fff6e7" />
+              </svg>
+            </span>
+            <span class="brand__name">Enigma <span class="brand__num">3000</span></span>
+          </div>
+          <p>Humor de sofá.<br />Cero lectura de mentes.</p>
+        </div>
+        <div class="footer-note">
+          <p>
+            <strong>Hecho con humor y cariño.</strong> Ninguna mujer es un monolito y ninguna frase resume a nadie.
+            Esta app no lee mentes ni sustituye una conversación honesta. Si la cosa se pone seria, hablen en serio
+            y, si hace falta, busquen ayuda profesional.
+          </p>
+          <p class="footer-small">
+            Tus «grandes despistes» se guardan solo en este navegador. © 2026 Enigma 3000 ·
+            <a href="https://github.com/MulticoreCL/enigma-3000" target="_blank" rel="noopener noreferrer">Código en GitHub</a>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script type="module" src="/js/app.js"></script>
+  </body>
+</html>
