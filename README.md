@@ -135,6 +135,7 @@ enigma-3000/
 
 ## Créditos y licencia
 
-- Código bajo licencia [MIT](LICENSE).
-- Tipografías: [Fraunces](https://fonts.google.com/specimen/Fraunces) y [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk), SIL Open Font License 1.1.
+- **Licencia:** [Creative Commons Atribución-SinDerivadas 4.0 Internacional (CC BY-ND 4.0)](LICENSE) · [resumen oficial en español](https://creativecommons.org/licenses/by-nd/4.0/deed.es). Proyecto protegido por Creative Commons Atribución-SinDerivadas 4.0 Internacional: puedes compartirlo tal cual y con atribución, sin versiones derivadas.
+- **Desarrollado por** [Multicore.cl](https://multicore.cl). Proyecto hermano: [bano-libre](https://github.com/MulticoreCL/bano-libre).
+- **Tipografías:** [Fraunces](https://fonts.google.com/specimen/Fraunces) y [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk), SIL Open Font License 1.1 (las fuentes mantienen su propia licencia).
 - Hecho con humor de sofá y cariño. Ninguna lectura de mentes fue dañada (ni realizada) durante el desarrollo.
